@@ -57,23 +57,169 @@ wait until clk = '1' and clk'event;
 we_digito <= '1';
 ----------------------------------------------ESCRIBIMOS EL NUMERO BCD
 digito <= "0001";
-peso_digito <= "00";				--BCD: 1471
+peso_digito <= "00";				--BCD: 1234
 wait until clk = '1' and clk'event;
-digito <= "0100";
+digito <= "0010";
 peso_digito <= "01";
 wait until clk = '1' and clk'event;
-digito <= "0111";
+digito <= "0011";
 peso_digito <= "10";
 wait until clk = '1' and clk'event;
-digito <= "0001";
+digito <= "0100";
 peso_digito <= "11";
 wait until clk = '1' and clk'event;
 start <= '1';
 wait until clk = '1' and clk'event;
-wait for 4*T_CLK;
+wait for 3*T_CLK;
 wait until clk = '1' and clk'event;
+nRst <= '0';
+we_digito <= '0';
+wait until clk = '1' and clk'event;
+-------------------------------------------------------------------------
+nRst <= '1';
+we_digito <= '1';
+----------------------------------------------ESCRIBIMOS EL NUMERO BCD
+digito <= "0010";
+peso_digito <= "00";				--BCD: 2760
+wait until clk = '1' and clk'event;
+digito <= "0111";
+peso_digito <= "01";
+wait until clk = '1' and clk'event;
+digito <= "0110";
+peso_digito <= "10";
+wait until clk = '1' and clk'event;
+digito <= "0000";
+peso_digito <= "11";
+wait until clk = '1' and clk'event;
+start <= '1';
+wait until clk = '1' and clk'event;
+wait for 3*T_CLK;
+wait until clk = '1' and clk'event;
+nRst <= '0';
+we_digito <= '0';
+wait until clk = '1' and clk'event;
+-------------------------------------------------------------------------
+
+nRst <= '1';
+we_digito <= '1';
+----------------------------------------------ESCRIBIMOS EL NUMERO BCD
+digito <= "0000";
+peso_digito <= "00";				--BCD: 0607
+wait until clk = '1' and clk'event;
+digito <= "0110";
+peso_digito <= "01";
+wait until clk = '1' and clk'event;
+digito <= "0000";
+peso_digito <= "10";
+wait until clk = '1' and clk'event;
+digito <= "0111";
+peso_digito <= "11";
+wait until clk = '1' and clk'event;
+start <= '1';
+wait until clk = '1' and clk'event;
+wait for 3*T_CLK;
+wait until clk = '1' and clk'event;
+nRst <= '0';
+we_digito <= '0';
+wait until clk = '1' and clk'event;
+-------------------------------------------------------------------------
+
+nRst <= '1';
+we_digito <= '1';
+----------------------------------------------ESCRIBIMOS EL NUMERO BCD
+digito <= "0000";
+peso_digito <= "00";				--BCD: 0345
+wait until clk = '1' and clk'event;
+digito <= "0011";
+peso_digito <= "01";
+wait until clk = '1' and clk'event;
+digito <= "0100";
+peso_digito <= "10";
+wait until clk = '1' and clk'event;
+digito <= "0101";
+peso_digito <= "11";
+wait until clk = '1' and clk'event;
+start <= '1';
+wait until clk = '1' and clk'event;
+wait for 3*T_CLK;
+wait until clk = '1' and clk'event;
+nRst <= '0';
+we_digito <= '0';
+wait until clk = '1' and clk'event;
+-------------------------------------------------------------------------
+
+nRst <= '1';
+we_digito <= '1';
+----------------------------------------------ESCRIBIMOS EL NUMERO BCD
+digito <= "0000";
+peso_digito <= "00";				--BCD: 0020
+wait until clk = '1' and clk'event;
+digito <= "0000";
+peso_digito <= "01";
+wait until clk = '1' and clk'event;
+digito <= "0010";
+peso_digito <= "10";
+wait until clk = '1' and clk'event;
+digito <= "0000";
+peso_digito <= "11";
+wait until clk = '1' and clk'event;
+start <= '1';
+wait until clk = '1' and clk'event;
+wait for 3*T_CLK;
+wait until clk = '1' and clk'event;
+nRst <= '0';
+we_digito <= '0';
+wait until clk = '1' and clk'event;
+-------------------------------------------------------------------------
+
+nRst <= '1';
+we_digito <= '1';
+----------------------------------------------ESCRIBIMOS EL NUMERO BCD
+digito <= "0111";
+peso_digito <= "00";				--BCD: 7003
+wait until clk = '1' and clk'event;
+digito <= "0000";
+peso_digito <= "01";
+wait until clk = '1' and clk'event;
+digito <= "0000";
+peso_digito <= "10";
+wait until clk = '1' and clk'event;
+digito <= "0011";
+peso_digito <= "11";
+wait until clk = '1' and clk'event;
+start <= '1';
+wait until clk = '1' and clk'event;
+wait for 3*T_CLK;
+wait until clk = '1' and clk'event;
+nRst <= '0';
+we_digito <= '0';
+wait until clk = '1' and clk'event;
+-------------------------------------------------------------------------
 
 
+nRst <= '1';
+we_digito <= '1';
+----------------------------------------------ESCRIBIMOS EL NUMERO BCD
+digito <= "1001";
+peso_digito <= "00";				--BCD: 9999
+wait until clk = '1' and clk'event;
+digito <= "1001";
+peso_digito <= "01";
+wait until clk = '1' and clk'event;
+digito <= "1001";
+peso_digito <= "10";
+wait until clk = '1' and clk'event;
+digito <= "1001";
+peso_digito <= "11";
+wait until clk = '1' and clk'event;
+start <= '1';
+wait until clk = '1' and clk'event;
+wait for 3*T_CLK;
+wait until clk = '1' and clk'event;
+nRst <= '0';
+we_digito <= '0';
+wait until clk = '1' and clk'event;
+-------------------------------------------------------------------------
 assert(false) report "FIN" severity failure;
   end process;
 end test;

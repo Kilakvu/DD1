@@ -27,28 +27,22 @@ dut: entity Work.sum_BCD_1(rtl)
 process
 begin
  C_in <= '0';
- A <= X"7";
- B <= X"1";
+B <= X"0";
+ A <= X"0";
  wait for T_CLK;
- wait for T_CLK;
+B <= X"0";
+ A <= X"0";
+for i in 1 to 10 loop
+	wait for T_CLK;
+		for j in 1 to 10 loop
+			wait for T_CLK;
+			A <= A + 1;
+		end loop;
+		 A <= X"0";
+		B <= B + 1;
 
-C_in <= '0';
- A <= X"7";
- B <= X"7";
- wait for T_CLK;
- wait for T_CLK;
+end loop;
 
-C_in <= '0';
- A <= X"9";
- B <= X"9";
- wait for T_CLK;
- wait for T_CLK;
-
-C_in <= '0';
- A <= X"2";
- B <= X"1";
- wait for T_CLK;
- wait for T_CLK;
 
  assert false report "acabo" severity failure;
  end process;
