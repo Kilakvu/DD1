@@ -1,0 +1,191 @@
+{C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity conv_BCD_a_BIN_sec
+-- Compiling architecture rtl of conv_BCD_a_BIN_sec
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_2.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_2.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity cronometro_2
+-- Compiling architecture rtl of cronometro_2
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/control.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/control.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity control
+-- Compiling architecture rtl of control
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_3.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_3.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity cronometro_3
+-- Compiling architecture rtl of cronometro_3
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_modulo_prog.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_modulo_prog.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity test_modulo_prog
+-- Compiling architecture test of test_modulo_prog
+-- Loading entity modulo_prog
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod94.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod94.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity test_contadorBCD_mod94
+-- Compiling architecture test of test_contadorBCD_mod94
+-- Loading entity contadorBCD_mod94
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec_DP.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec_DP.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity conv_BCD_a_BIN_sec_DP
+-- Compiling architecture rtl of conv_BCD_a_BIN_sec_DP
+-- Loading entity conv_BCD_a_BIN_sec
+-- Loading entity acum_suma_prod
+-- Loading entity control
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_2.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_2.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity test_cronometro_2
+-- Compiling architecture test of test_cronometro_2
+-- Loading entity cronometro_2
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/modulo_prog.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/modulo_prog.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity modulo_prog
+-- Compiling architecture rtl of modulo_prog
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod94.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod94.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity contadorBCD_mod94
+-- Compiling architecture rtl of contadorBCD_mod94
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro.vhd} {1 {vcom -work work -2008 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity cronometro
+-- Compiling architecture rtl of cronometro
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_sum_BCD_1.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_sum_BCD_1.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity test_sum_BCD_1
+-- Compiling architecture test of test_sum_BCD_1
+-- Loading entity sum_BCD_1
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod816.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod816.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity contadorBCD_mod816
+-- Compiling architecture rtl of contadorBCD_mod816
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro.vhd} {1 {vcom -work work -2008 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity test_cronometro
+-- Compiling architecture test of test_cronometro
+-- Loading entity cronometro
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/conv_BCD_a_BIN_sec_DP_tb.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/conv_BCD_a_BIN_sec_DP_tb.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity conv_BCD_a_BIN_sec_DP_tb
+-- Compiling architecture test of conv_BCD_a_BIN_sec_DP_tb
+-- Loading entity conv_BCD_a_BIN_sec_DP
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod816.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod816.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity test_contadorBCD_mod816
+-- Compiling architecture test of test_contadorBCD_mod816
+-- Loading entity contadorBCD_mod816
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/sum_BCD_1.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/sum_BCD_1.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity sum_BCD_1
+-- Compiling architecture rtl of sum_BCD_1
+
+} {} {}} {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/acum_suma_prod.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/acum_suma_prod.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity acum_suma_prod
+-- Compiling architecture rtl of acum_suma_prod
+
+} {} {}}

@@ -1,0 +1,838 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/BT2.P16
+Eacum_suma_prod
+Z0 w1671636889
+Z1 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z2 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z5 dC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim
+Z6 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/acum_suma_prod.vhd
+Z7 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/acum_suma_prod.vhd
+l0
+L6
+VfF?@DQb6z>MMAd8^ig;T`1
+!s100 iKgTSS_iVAiN4;`eJYW121
+Z8 OV;C;10.4d;61
+32
+Z9 !s110 1672754624
+!i10b 1
+Z10 !s108 1672754624.000000
+Z11 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/acum_suma_prod.vhd|
+Z12 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/acum_suma_prod.vhd|
+!i113 1
+Z13 o-work work -2002 -explicit
+Z14 tExplicit 1
+Artl
+R1
+R2
+R3
+R4
+Z15 DEx4 work 14 acum_suma_prod 0 22 fF?@DQb6z>MMAd8^ig;T`1
+l17
+L15
+VUN9i1KD2;bfF5[3XzWezn1
+!s100 cfS1TzP]k>?zY8Z?n0RGU0
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+R14
+Econtadorbcd_mod816
+Z16 w1671050192
+R1
+R2
+R3
+R4
+R5
+Z17 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod816.vhd
+Z18 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod816.vhd
+l0
+L6
+VBh?m797MF:W8TAYmN?Abc1
+!s100 LI`Hbdz]A4h8I[l4Ij@L80
+R8
+32
+R9
+!i10b 1
+R10
+Z19 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod816.vhd|
+Z20 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod816.vhd|
+!i113 1
+R13
+R14
+Artl
+R1
+R2
+R3
+R4
+Z21 DEx4 work 18 contadorbcd_mod816 0 22 Bh?m797MF:W8TAYmN?Abc1
+l21
+L17
+VzRZCNEZNmfa@DUz58NUQC1
+!s100 f>3L:EFl1U6Yd9gA2O@W?0
+R8
+32
+R9
+!i10b 1
+R10
+R19
+R20
+!i113 1
+R13
+R14
+Econtadorbcd_mod94
+R16
+R1
+R2
+R3
+R4
+R5
+Z22 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod94.vhd
+Z23 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod94.vhd
+l0
+L6
+VA1_9e@b75?[HVg[^o;WiY1
+!s100 H5AeZ<^:U@od3[QDMKoXb3
+R8
+32
+R9
+!i10b 1
+R10
+Z24 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod94.vhd|
+Z25 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/contadorBCD_mod94.vhd|
+!i113 1
+R13
+R14
+Artl
+R1
+R2
+R3
+R4
+Z26 DEx4 work 17 contadorbcd_mod94 0 22 A1_9e@b75?[HVg[^o;WiY1
+l19
+L16
+V16mZjHmRdRzh27[UjM9gY3
+!s100 _EZ8Unf:XM0_9nKEzMIBN3
+R8
+32
+R9
+!i10b 1
+R10
+R24
+R25
+!i113 1
+R13
+R14
+Econtrol
+Z27 w1671637356
+R1
+R2
+R3
+R4
+R5
+Z28 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/control.vhd
+Z29 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/control.vhd
+l0
+L6
+VDUa7I=h3SB?1kz5`8f:A]1
+!s100 OSd3[gz@U<@l8cIQWzdPN0
+R8
+32
+R9
+!i10b 1
+R10
+Z30 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/control.vhd|
+Z31 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/control.vhd|
+!i113 1
+R13
+R14
+Artl
+R1
+R2
+R3
+R4
+Z32 DEx4 work 7 control 0 22 DUa7I=h3SB?1kz5`8f:A]1
+l20
+L16
+Vbj@z:G0?H76@m6gJSkeNi1
+!s100 04:aPf37DLKWk9FT@J^Rb0
+R8
+32
+R9
+!i10b 1
+R10
+R30
+R31
+!i113 1
+R13
+R14
+Econv_bcd_a_bin_sec
+Z33 w1671642733
+R1
+R2
+R3
+R4
+R5
+Z34 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec.vhd
+Z35 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec.vhd
+l0
+L6
+V<m;EKI6CET73?_GXD^<5f0
+!s100 ?mz@?7^bQdMT61bZoP<gj1
+R8
+32
+R9
+!i10b 1
+R10
+Z36 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec.vhd|
+Z37 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec.vhd|
+!i113 1
+R13
+R14
+Artl
+R1
+R2
+R3
+R4
+Z38 DEx4 work 18 conv_bcd_a_bin_sec 0 22 <m;EKI6CET73?_GXD^<5f0
+l24
+L18
+Vje>5SN7X8YQhkASm8<KB?0
+!s100 iHW2;OQ783gdZRM_d`U4R3
+R8
+32
+R9
+!i10b 1
+R10
+R36
+R37
+!i113 1
+R13
+R14
+Econv_bcd_a_bin_sec_dp
+Z39 w1671713135
+R1
+R2
+R3
+R4
+R5
+Z40 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec_DP.vhd
+Z41 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec_DP.vhd
+l0
+L6
+V725D5YK<CL2XU[DcC@oj_3
+!s100 FRglo5X9f?4cg[86^h3<Q0
+R8
+32
+R9
+!i10b 1
+R10
+Z42 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec_DP.vhd|
+Z43 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/conv_BCD_a_BIN_sec_DP.vhd|
+!i113 1
+R13
+R14
+Artl
+R32
+R15
+R38
+R1
+R2
+R3
+R4
+Z44 DEx4 work 21 conv_bcd_a_bin_sec_dp 0 22 725D5YK<CL2XU[DcC@oj_3
+l24
+L19
+VDJ0PJlR<oT?7AzbzN`<`I1
+!s100 <774m7:JP23GPAL_CKIHZ1
+R8
+32
+R9
+!i10b 1
+R10
+R42
+R43
+!i113 1
+R13
+R14
+Econv_bcd_a_bin_sec_dp_tb
+Z45 w1672066158
+R1
+R2
+R3
+R4
+R5
+Z46 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/conv_BCD_a_BIN_sec_DP_tb.vhd
+Z47 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/conv_BCD_a_BIN_sec_DP_tb.vhd
+l0
+L6
+V47J@YhT4l7]ci?_Fj^NKM1
+!s100 J1VFS;zPX^k7VM;k8W:Rg2
+R8
+32
+R9
+!i10b 1
+R10
+Z48 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/conv_BCD_a_BIN_sec_DP_tb.vhd|
+Z49 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/conv_BCD_a_BIN_sec_DP_tb.vhd|
+!i113 1
+R13
+R14
+Atest
+R44
+R1
+R2
+R3
+R4
+DEx4 work 24 conv_bcd_a_bin_sec_dp_tb 0 22 47J@YhT4l7]ci?_Fj^NKM1
+l22
+L10
+VdMi9S9]HI:1_<YCzgNH>12
+!s100 n8DSC74V_izg4zF9Oa1En3
+R8
+32
+R9
+!i10b 1
+R10
+R48
+R49
+!i113 1
+R13
+R14
+Ecronometro
+Z50 w1672704214
+R1
+R2
+R3
+R4
+R5
+Z51 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro.vhd
+Z52 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro.vhd
+l0
+L11
+VHZPIcJ[^Xe?WTl<6V4G;33
+!s100 08H]WVP[L@:H4COJ[Tcm_3
+R8
+33
+Z53 !s110 1672754625
+!i10b 1
+R10
+Z54 !s90 -reportprogress|300|-work|work|-2008|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro.vhd|
+Z55 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro.vhd|
+!i113 1
+Z56 o-work work -2008 -explicit
+R14
+Artl
+R1
+R2
+R3
+R4
+Z57 DEx4 work 10 cronometro 0 22 HZPIcJ[^Xe?WTl<6V4G;33
+l52
+L31
+V0A=M[Ad07E<i>@bG6=R`m0
+!s100 DS<XeINNIhDhM8dBo00HY2
+R8
+33
+R53
+!i10b 1
+R10
+R54
+R55
+!i113 1
+R56
+R14
+Ecronometro_2
+Z58 w1672752289
+R1
+R2
+R3
+R4
+R5
+Z59 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_2.vhd
+Z60 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_2.vhd
+l0
+L5
+VT4GEo]ZILWOoGF<_WU>1S0
+!s100 `2hzOAADA4C7@B[e05W1M3
+R8
+32
+R53
+!i10b 1
+Z61 !s108 1672754625.000000
+Z62 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_2.vhd|
+Z63 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_2.vhd|
+!i113 1
+R13
+R14
+Artl
+R1
+R2
+R3
+R4
+Z64 DEx4 work 12 cronometro_2 0 22 T4GEo]ZILWOoGF<_WU>1S0
+l32
+L22
+VoWPX6ei5R1m>I9aaX>jPQ1
+!s100 IgB@DCjiODKMMdobKojN?0
+R8
+32
+R53
+!i10b 1
+R61
+R62
+R63
+!i113 1
+R13
+R14
+Ecronometro_3
+Z65 w1672753762
+R1
+R2
+R3
+R4
+R5
+Z66 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_3.vhd
+Z67 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_3.vhd
+l0
+L5
+Vhle:UzcM07aU8d5PKF3e11
+!s100 L?8XZ;ZmKX?:HXRRIPK5@1
+R8
+32
+R53
+!i10b 1
+R61
+Z68 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_3.vhd|
+Z69 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/cronometro_3.vhd|
+!i113 1
+R13
+R14
+Artl
+R1
+R2
+R3
+R4
+Z70 DEx4 work 12 cronometro_3 0 22 hle:UzcM07aU8d5PKF3e11
+l35
+L23
+VOBz@d:Y;>afZUZJ_bRY0S1
+!s100 m9^]glK@QhTbBWGaaR2Bn3
+R8
+32
+R53
+!i10b 1
+R61
+R68
+R69
+!i113 1
+R13
+R14
+Emodulo_prog
+Z71 w1671394917
+R1
+R2
+R3
+R4
+R5
+Z72 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/modulo_prog.vhd
+Z73 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/modulo_prog.vhd
+l0
+L6
+VeIf;A:BZP9=^8;0OR@HP;2
+!s100 W1A[dT0Q[85cD8[C?U8Ub1
+R8
+32
+R9
+!i10b 1
+R10
+Z74 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/modulo_prog.vhd|
+Z75 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/modulo_prog.vhd|
+!i113 1
+R13
+R14
+Artl
+R1
+R2
+R3
+R4
+Z76 DEx4 work 11 modulo_prog 0 22 eIf;A:BZP9=^8;0OR@HP;2
+l17
+L15
+V^1e::@3iLEm=POSdd7l370
+!s100 IRe3cNaYN[LX1fST4@jUS0
+R8
+32
+R9
+!i10b 1
+R10
+R74
+R75
+!i113 1
+R13
+R14
+Esum_bcd_1
+Z77 w1671576260
+R1
+R2
+R3
+R4
+R5
+Z78 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/sum_BCD_1.vhd
+Z79 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/sum_BCD_1.vhd
+l0
+L6
+VN`hRVfYZZmY4mj6PJdZG81
+!s100 2eBR8R2^EczeNN5U1bO>?1
+R8
+32
+R9
+!i10b 1
+R10
+Z80 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/sum_BCD_1.vhd|
+Z81 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/vhdl/sum_BCD_1.vhd|
+!i113 1
+R13
+R14
+Artl
+R1
+R2
+R3
+R4
+Z82 DEx4 work 9 sum_bcd_1 0 22 N`hRVfYZZmY4mj6PJdZG81
+l19
+L15
+VKk4>ES`c^]M:RINZn>CV>1
+!s100 N=I1;I2c4YCQ68aSeI9F60
+R8
+32
+R9
+!i10b 1
+R10
+R80
+R81
+!i113 1
+R13
+R14
+Etest_contadorbcd_mod816
+R16
+R1
+R2
+R3
+R4
+R5
+Z83 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod816.vhd
+Z84 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod816.vhd
+l0
+L5
+VA>1C`FjHFHO[RPbAA4gg73
+!s100 ha];FYST`zQ?I17=OiMl]0
+R8
+32
+R9
+!i10b 1
+R10
+Z85 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod816.vhd|
+Z86 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod816.vhd|
+!i113 1
+R13
+R14
+Atest
+R21
+R1
+R2
+R3
+R4
+DEx4 work 23 test_contadorbcd_mod816 0 22 A>1C`FjHFHO[RPbAA4gg73
+l17
+L8
+V3^Q@IPn9_PI3DP<O8>KH13
+!s100 2cY89l0RZ3T7[JcbkiK[<0
+R8
+32
+R9
+!i10b 1
+R10
+R85
+R86
+!i113 1
+R13
+R14
+Etest_contadorbcd_mod94
+R16
+R1
+R2
+R3
+R4
+R5
+Z87 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod94.vhd
+Z88 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod94.vhd
+l0
+L5
+V>2ZkK`^kE;0VMA3^Sj7>R0
+!s100 <RhW@FPG9CSie^gW8=M?P3
+R8
+32
+R9
+!i10b 1
+R10
+Z89 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod94.vhd|
+Z90 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_contadorBCD_mod94.vhd|
+!i113 1
+R13
+R14
+Atest
+R26
+R1
+R2
+R3
+R4
+DEx4 work 22 test_contadorbcd_mod94 0 22 >2ZkK`^kE;0VMA3^Sj7>R0
+l17
+L8
+V9]^zX<0E8CG6D<D1D:0Tc2
+!s100 PkamjKXKUi>fUEbTV5<103
+R8
+32
+R9
+!i10b 1
+R10
+R89
+R90
+!i113 1
+R13
+R14
+Etest_cronometro
+Z91 w1672750322
+R1
+R2
+R3
+R4
+R5
+Z92 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro.vhd
+Z93 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro.vhd
+l0
+L11
+VXa21_nfJT58mQ2?Wn;;f11
+!s100 [3Dle3_hanfQbaWQOg>3C0
+R8
+33
+R9
+!i10b 1
+R10
+Z94 !s90 -reportprogress|300|-work|work|-2008|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro.vhd|
+Z95 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro.vhd|
+!i113 1
+R56
+R14
+Atest
+R57
+R1
+R2
+R3
+R4
+DEx4 work 15 test_cronometro 0 22 Xa21_nfJT58mQ2?Wn;;f11
+l31
+L14
+VA6XTKCUWgdI]2=6KYYLFb3
+!s100 G0bUkfjN6jC^0lTO@1n]11
+R8
+33
+R9
+!i10b 1
+R10
+R94
+R95
+!i113 1
+R56
+R14
+Etest_cronometro_2
+Z96 w1672751876
+R1
+R2
+R3
+R4
+R5
+Z97 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_2.vhd
+Z98 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_2.vhd
+l0
+L11
+VBQY:@CPDL4Ujh_N?S[?180
+!s100 Gk0::K?VkEhFJn7<C`3WF1
+R8
+32
+R53
+!i10b 1
+R61
+Z99 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_2.vhd|
+Z100 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_2.vhd|
+!i113 1
+R13
+R14
+Atest
+R64
+R1
+R2
+R3
+R4
+DEx4 work 17 test_cronometro_2 0 22 BQY:@CPDL4Ujh_N?S[?180
+l28
+L14
+V_WQbVXFRS8JQ4UV<4:lJ53
+!s100 BEOEPD8:EnBn>:PH9Y=G70
+R8
+32
+R53
+!i10b 1
+R61
+R99
+R100
+!i113 1
+R13
+R14
+Etest_cronometro_3
+Z101 w1672753900
+R1
+R2
+R3
+R4
+R5
+Z102 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_3.vhd
+Z103 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_3.vhd
+l0
+L11
+V>bgQZk;FNU2G:<d_j=bnX2
+!s100 i=g7Iamc8a>7zza7>nDKT3
+R8
+32
+R53
+!i10b 1
+R61
+Z104 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_3.vhd|
+Z105 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_cronometro_3.vhd|
+!i113 1
+R13
+R14
+Atest
+R70
+R1
+R2
+R3
+R4
+Z106 DEx4 work 17 test_cronometro_3 0 22 >bgQZk;FNU2G:<d_j=bnX2
+l29
+L14
+Z107 VGT0WnTB9>MB3mL4NS?9V>1
+Z108 !s100 :B[oeD0CjkgPQhR_zKVfU1
+R8
+32
+R53
+!i10b 1
+R61
+R104
+R105
+!i113 1
+R13
+R14
+Etest_modulo_prog
+Z109 w1671395016
+R1
+R2
+R3
+R4
+R5
+Z110 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_modulo_prog.vhd
+Z111 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_modulo_prog.vhd
+l0
+L5
+VJ;6MRnN]gz9cc6O[X1]A@1
+!s100 IEYe<i6DbaAc9Qe8IYKzJ2
+R8
+32
+R9
+!i10b 1
+R10
+Z112 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_modulo_prog.vhd|
+Z113 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_modulo_prog.vhd|
+!i113 1
+R13
+R14
+Atest
+R76
+R1
+R2
+R3
+R4
+DEx4 work 16 test_modulo_prog 0 22 J;6MRnN]gz9cc6O[X1]A@1
+l16
+L8
+VcEZm>d_PHTVEAJCQokajd3
+!s100 _P[@CR`?5>G?Bb?UZ74lW3
+R8
+32
+R9
+!i10b 1
+R10
+R112
+R113
+!i113 1
+R13
+R14
+Etest_sum_bcd_1
+Z114 w1671576924
+R1
+R2
+R3
+R4
+R5
+Z115 8C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_sum_BCD_1.vhd
+Z116 FC:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_sum_BCD_1.vhd
+l0
+L5
+Vl`6z;@`kEGG[HYG7=7LOn2
+!s100 Pff60J=<XO9CiIdUf^17i1
+R8
+32
+R9
+!i10b 1
+R10
+Z117 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_sum_BCD_1.vhd|
+Z118 !s107 C:/Users/kilak.LAPTOP-U1OE4U5R/Desktop/UNIVERSIDAD/DD1/BLOQUE II/P17/modelsim/test_sum_BCD_1.vhd|
+!i113 1
+R13
+R14
+Atest
+R82
+R1
+R2
+R3
+R4
+DEx4 work 14 test_sum_bcd_1 0 22 l`6z;@`kEGG[HYG7=7LOn2
+l16
+L8
+VHnBgPHXb<[77Qb6H1_;Tf3
+!s100 bm5cG?Kd><L>`2N1@Q03^0
+R8
+32
+R9
+!i10b 1
+R10
+R117
+R118
+!i113 1
+R13
+R14
