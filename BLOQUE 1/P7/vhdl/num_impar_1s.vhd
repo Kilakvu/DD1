@@ -3,7 +3,7 @@
 
 -- Version: 1.0
 -- Fecha:   6-10-2020
--- Autor:   Atahualpa Yupanqui
+-- Autor:   Ricardo Gomez
  
 library ieee;
 use ieee.std_logic_1164.all;
@@ -17,6 +17,6 @@ end entity;
 
 architecture rtl of num_impar_1s is
 begin
-  impar_1s <= Din(3) xor Din(2) xor Din(1) xor Din(0);   -- Sentencia concurrente de asignación
+  impar_1s <= Din(3) xor Din(2) xor Din(1) xor Din(0);   -- Sentencia concurrente de asignaciÃ³n
 
 end rtl; 
