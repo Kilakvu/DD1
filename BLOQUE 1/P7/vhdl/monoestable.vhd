@@ -1,8 +1,6 @@
 -- Modelo VHDL sintetizable de un monoestable que genera un pulso de 4 segundos
-
--- Version: 1.0
--- Fecha:   6-10-2020
--- Autor:   Atahualpa Yupanqui
+-- Fecha:   6-10-2022
+-- Autor:   RICARDO GOMEZ
 
 library ieee;
 use ieee.std_logic_1164.all;
